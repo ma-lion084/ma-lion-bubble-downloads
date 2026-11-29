@@ -7,4 +7,4 @@ OBSで配信者の返事やYouTubeコメントを吹き出しにできるMacア�
 
 リリースの「Assets」で、名前が `ma-lion-bubble-` から始まるMac版ZIPを選んでください。
 
-[版ごとのダウンロード回数を見る](https://fukidashichau.ma-sugasuga20.chatgpt.site/downloads/counts.html)
+[ダウンロード回数を見る（各版の最新版・旧版を含む累計）](https://fukidashichau.ma-sugasuga20.chatgpt.site/downloads/counts)
